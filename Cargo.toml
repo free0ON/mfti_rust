@@ -1,0 +1,3 @@
+[workspace]
+resolwer="3"
+members=["lecture5"]
